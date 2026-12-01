@@ -31,7 +31,6 @@ PET_FIELDS = [("name", "Pet name", None), ("species", "Species", ["Dog", "Cat"])
 SESSION_FIELDS = [("minutes", "Minutes (1-240)", None), ("score", "Score (1-10)", None)]
 
 def form(title, fields, check, old={}):
-    """Show a pop-up form. Return the checked values, or None if cancelled."""
     window, inputs, result = tk.Toplevel(padx=15, pady=15), {}, []
     window.title(title)
     for row, (key, label, options) in enumerate(fields):
@@ -56,7 +55,6 @@ def form(title, fields, check, old={}):
     return result[0] if result else None
 
 def make_panel(title, columns, actions, side):
-    """Create a titled table with its buttons."""
     panel = ttk.LabelFrame(root, text=title, padding=8)
     panel.pack(side=side, fill="both", expand=True, padx=8, pady=8)
     bar = ttk.Frame(panel)
