@@ -1,18 +1,13 @@
 # PAWgress – Pet Rehabilitation Management System
-## Technical Documentation – CS 26 Exam 3 (Weeks 6–7)
 
 ## 1. Project Information
 
 | Field | Details |
 |---|---|
 | Project title | PAWgress – Pet Rehabilitation Management System |
-| Student | [Student Name / Group Members] |
+| Student | Zen Afi Inarsao & Kenneth Jay Balani |
 | Course | CS 26 – Software Development Fundamentals |
-| Examination | Exam 3 – Technical Documentation |
-| Development tools | Python 3, Tkinter/ttk, SQLite (`sqlite3`) |
-| Application type | Local desktop application |
 | Main source file | `PAWgress - python(4).py` |
-| Submission date | [Submission Date] |
 
 This documentation describes the submitted Python implementation. Code excerpts are taken from the source or reformatted for readability. The test results distinguish verified database/callback behavior, student-supplied GUI screenshot evidence, and workflows that still require manual testing.
 
@@ -26,8 +21,9 @@ The system primarily focuses on the customer or pet owner's perspective because 
 
 ### 2.2 Intended Users
 
-- **Pet owners (primary users):** Create an account, manage one or more pet profiles, view recorded therapy plans and appointments, track activity completion, add personal care notes, and submit payment information.
-- **Trusted local billing operator (secondary user):** Create bills, view submitted payment information, and manually confirm received payments through the separate billing mode.
+- **Pet owners (customers):** Create and manage personal accounts, manage one or more pet profiles, view recorded therapy plans and appointments, track activity completion, monitor wellness history, add personal care notes, and submit payment information.
+
+PAWgress is specifically designed from the customer's perspective, focusing on accessibility, convenience, and ease of use for pet owners in managing and monitoring their pets' rehabilitation journey. Veterinarians, clinic staff, and administrators are outside the intended user scope of the system.
 
 ### 2.3 Objectives
 
@@ -483,145 +479,145 @@ The following 24 screenshots were supplied by the student from a Windows demonst
 
 **Figure 1. Pet owner sign-in**
 
-![Pet owner sign-in](screenshots/login.webp)
+![Pet owner sign-in]![alt text](image.png)
 
 The maximized sign-in window provides email and password fields and a Create Account button.
 
 **Figure 2. Account registration**
 
-![Account registration](screenshots/create_account.webp)
+![Account registration]![alt text](image-1.png)
 
 The registration form collects the owner name, email, password, and password confirmation.
 
 **Figure 3. Home before pet registration**
 
-![Home before pet registration](screenshots/home_empty.webp)
+![Home before pet registration]![alt text](image-2.png)
 
 The dashboard prompts the owner to add a first pet before tracking rehabilitation.
 
 **Figure 4. Profile before pet registration**
 
-![Profile before pet registration](screenshots/profile_empty.webp)
+![Profile before pet registration]![alt text](image-3.png)
 
 The signed-in profile displays the account information and an empty pet list.
 
 **Figure 5. Add pet pop-up**
 
-![Add pet pop-up](screenshots/add_pet.webp)
+![Add pet pop-up]![alt text](image-4.png)
 
 The form provides species selection, breed, separate years and months inputs, condition, and Save/Cancel actions.
 
 **Figure 6. Completed pet registration form**
 
-![Completed pet registration form](screenshots/add_pet_filled.webp)
+![Completed pet registration form]![alt text](image-5.png)
 
 The example form contains a five-month-old dog named Loki and an owner-entered condition.
 
 **Figure 7. Home after pet registration**
 
-![Home after pet registration](screenshots/home.webp)
+![Home after pet registration]![alt text](image-6.png)
 
 Loki appears as the active pet; the dashboard displays the recorded condition, 0% therapy completion, and no upcoming appointment.
 
 **Figure 8. Personal care note pop-up**
 
-![Personal care note pop-up](screenshots/care_note.webp)
+![Personal care note pop-up]![alt text](image-7.png)
 
 The owner can enter a personal observation through a separate form.
 
 **Figure 9. Personal care note entry**
 
-![Personal care note entry](screenshots/care_note_filled.webp)
+![Personal care note entry]![alt text](image-8.png)
 
 The example observation is entered before saving; this screenshot does not establish that the note was saved.
 
 **Figure 10. Therapy plan**
 
-![Therapy plan](screenshots/therapy.webp)
+![Therapy plan]![alt text](image-9.png)
 
 The page shows 0% completion and explains that no prescribed activities have been recorded.
 
 **Figure 11. Recovery progress**
 
-![Recovery progress](screenshots/progress.webp)
+![Recovery progress]![alt text](image-10.png)
 
 The page shows therapy completion and an empty wellness history. The completion percentage is not a clinical recovery score.
 
 **Figure 12. Appointment schedule**
 
-![Appointment schedule](screenshots/schedule.webp)
+![Appointment schedule]![alt text](image-11.png)
 
 The page displays the date and the absence of recorded appointments; owners must contact the clinic to book or reschedule.
 
 **Figure 13. Payments and pending GCash bill**
 
-![Payments and pending GCash bill](screenshots/payments.webp)
+![Payments and pending GCash bill]![alt text](image-12.png)
 
 The account shows a ₱1,500.00 demonstration charge, a pending GCash status, and a reference. Pending bills remain included in the outstanding amount.
 
 **Figure 14. Payment method selection**
 
-![Payment method selection](screenshots/payment_method.webp)
+![Payment method selection]![alt text](image-13.png)
 
 The pop-up permits bill selection and offers Cash or GCash. It instructs users to pay externally and enter receipt information only.
 
 **Figure 15. Cash payment information**
 
-![Cash payment information](screenshots/cash_form.webp)
+![Cash payment information]![alt text](image-14.png)
 
 The cash form requests the payer name and provides Confirm and Cancel buttons.
 
 **Figure 16. Cash payment information entered**
 
-![Cash payment information entered](screenshots/cash_filled.webp)
+![Cash payment information entered]![alt text](image-15.png)
 
 An example payer name is supplied before confirmation.
 
 **Figure 17. Payment saved confirmation**
 
-![Payment saved confirmation](screenshots/pending_payment.webp)
+![Payment saved confirmation]![alt text](image-16.png)
 
 The confirmation states that clinic confirmation is awaited, and the bill now shows Pending and Cash rather than Paid.
 
 **Figure 18. GCash payment information**
 
-![GCash payment information](screenshots/gcash_form.webp)
+![GCash payment information]![alt text](image-17.png)
 
 The form contains the sender name, last four digits of the mobile number, and transaction reference. This capture shows entered values, not a completed transfer.
 
 **Figure 19. Profile with registered pet**
 
-![Profile with registered pet](screenshots/profile.webp)
+![Profile with registered pet]![alt text](image-18.png)
 
 The profile displays Loki as active with species, breed, and age, along with Select pet, Edit, Remove, Add pet, and Log out controls.
 
 **Figure 20. Edit account pop-up**
 
-![Edit account pop-up](screenshots/edit_account.webp)
+![Edit account pop-up]![alt text](image-19.png)
 
 The name field is prefilled with the current owner name.
 
 **Figure 21. Updated account name entry**
 
-![Updated account name entry](screenshots/edit_account_filled.webp)
+![Updated account name entry]![alt text](image-20.png)
 
 The example owner name is changed in the pop-up before saving.
 
 **Figure 22. Updated owner profile**
 
-![Updated owner profile](screenshots/account_updated.webp)
+![Updated owner profile]![alt text](image-21.png)
 
 The changed owner name appears on the profile while the existing pet remains listed.
 
 **Figure 23. Pet removal confirmation**
 
-![Pet removal confirmation](screenshots/delete_confirmation.webp)
+![Pet removal confirmation]![alt text](image-22.png)
 
 The application asks for confirmation before removal. This screenshot does not establish that deletion was completed.
 
 **Figure 24. Edit pet pop-up**
 
-![Edit pet pop-up](screenshots/edit_pet.webp)
+![Edit pet pop-up]![alt text](image-23.png)
 
 The existing pet details are prefilled, allowing the owner to edit the pet information; a saved edit is not shown.
 
