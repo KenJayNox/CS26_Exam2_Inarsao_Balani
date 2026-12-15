@@ -17,7 +17,7 @@ This documentation describes the submitted Python implementation. Code excerpts 
 
 Pet owners undergoing a rehabilitation program for their pets may have difficulty keeping track of therapy activities, appointments, wellness information, personal care notes, and rehabilitation expenses when these details are recorded separately. PAWgress provides a centralized desktop application where pet owners can access and manage their pets' information and monitor recorded rehabilitation activities.
 
-The system primarily focuses on the customer or pet owner's perspective because owners are responsible for following care instructions and monitoring their pets between clinic visits. The application also provides a separate local billing mode for a trusted operator to create bills and confirm received payments. It does not replace veterinary assessment or provide a complete clinic management system.
+The system primarily focuses on the customer or pet owner's perspective because owners are responsible for following care instructions and monitoring their pets between clinic visits. 
 
 ### 2.2 Intended Users
 
